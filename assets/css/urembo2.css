@@ -1,0 +1,23 @@
+.fruits{
+    background-color: chocolate;
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.car{
+    background-color: rgb(38, 242, 242);
+    border: 2px solid rgb(82, 226, 41);
+    padding: 20px;
+    margin: 15px;
+    text-align: center;
+    color: rgb(63, 28, 240);
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#comp{
+    background-color: blue;
+}

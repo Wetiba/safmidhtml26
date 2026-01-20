@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="assets/css/mystyle.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration page</title>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Registartion</h2>
+        <p>Please fill in your details below</p>
+
+        <form>
+            <div class="form-group">
+                <label for="">Fullname</label>
+                <input type="text" placeholder="Enter you name" required>
+            </div>
+            <div class="form-group">
+                <label for="">Email</label>
+                <input type="email" placeholder="Enter Email" required >
+            </div>
+            <div class="form-group">
+                <label for="">Phone Number</label>
+                <input type="text" placeholder="Enter phone NUmber" required>
+            </div>
+            <div class="form-group">
+                <label for="">Date of Birth</label>
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <label for="">Male</label>
+                <input type="radio" required name="gender">
+                <label for="">Female</label>
+                <input type="radio"required name="gender">
+                <label for="">Other</label>
+                <input type="radio" required name="gender">
+            </div>
+            <div class="form-group">
+                <label for="">Courses</label>
+                <select required>
+                    <option value=">--Select Coures-->"></option>
+                    <option> Webdevelopment</option>
+                    <option >Cyber-Security</option>
+                    <option >DataScience</option>
+                    <option >Reactjs</option>
+
+                </select>
+
+            </div>
+            <button class="btn">Register Student</button>
+
+
+        </form>
+
+    </div>
+    
+</body>
+</html>
